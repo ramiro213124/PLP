@@ -1,0 +1,22 @@
+-a(X,Y),a(Y,X)
+-a(X,Y),-a(Y,Z),a(X,Z)
+a(a,f(a))
+-a(a,a)
+
+Objeto          mensaje         colaboradores       ubicación del método    resultado
+Drone           newWith:        [:n1 :n2 ...]       Drone                   aDrone
+Drone           newWith:        [:n1 :n2 ...]       Robot                   aDrone
+Drone           new             -                   Object                  aDrone
+aDrone          initWith:       [:n1 :n2 ...]       Robot                   aDrone
+aDrone          init            -                   Drone                   aDrone
+aDrone          mover           -                   Drone                   aDrone
+0               <               10                  SmallInteger            True
+True            ifTrue:         [z:=(z+1)]          True                    1
+0               +               1                   SmallInteger            1
+aDrone          mover           -                   Robot                   aDrone
+[:n1 :n2 ...]   value: value:   0, 0                BlockClosure            #(1 1)
+0               +               1                   SmallInteger            1
+0               +               1                   SmallInteger            1
+#(1 1)          at:             1                   OrderedCollection       1
+#(1 1)          at:             2                   OrderedCollection       1
+

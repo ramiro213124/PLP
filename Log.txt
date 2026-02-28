@@ -1,0 +1,431 @@
+﻿
+
+1C82-A0K5-19E5-MAAX-400E-800E-****
+
+Windows XP 6.2
+AMD64
+Wow64Process
+WinAspi: -
+
+NT-SPTI used
+Nero Version: 7.10.1.0
+Internal Version: 7, 10, 1, 0
+
+Recorder:             <HL-DT-ST DVDRAM GUE1N>   Version: AS00 - HA 1 TA 1 - 7.10.1.0
+ Adapter driver:      <IDE>                     HA 1
+ Drive buffer  :      512kB
+ Bus Type      :      via Inquiry data (1) -> ATAPI, detected: ?
+ Connected to MMC as unknown drive with class-nr : 1
+ Drive is autodetected - recorder class: Std. MMC recorder
+CD-ROM:               <HL-DT-ST DVDRAM GUE1N    >Version: AS00 - HA 1 TA 1 - 7.10.1.0
+ Adapter driver:      <IDE>                     HA 1
+
+=== Scsi-Device-Map ===
+                     : HGST    HTS721010A9E630       storahci Port 0 ID 0  DMA: Off
+                     : HL-DT-STDVDRAM GUE1N    AS00  storahci Port 0 ID 0  DMA: Off
+                     : NVMe    Lexar SSD NM620 9846  stornvme Port 1 ID 0  DMA: Off
+
+=== CDRom-Device-Map ===
+HL-DT-ST DVDRAM GUE1N      D:   CdRom1
+=======================
+
+AutoRun : 1
+Excluded drive IDs: 
+WriteBufferSize: 83886080 (0) Byte
+BUFE           : 0
+Physical memory     : 2047MB (2097151kB)
+Free physical memory: 2047MB (2097151kB)
+Memory in use       : 35 %
+Uncached PFiles: 0x0
+Use Inquiry    : 1
+Global Bus Type: default (0)
+Check supported media : Disabled (0) 
+
+26.6.2024
+CD de audio
+18:33:04	#1 Text 0 File SCSIPTICommands.cpp, Line 424
+	LockMCN - completed sucessfully for IOCTL_STORAGE_MCN_CONTROL
+	
+18:33:04	#2 CDADOC -1 File Cdadoc.cpp, Line 1588
+	Audio item log info:
+	Audio document burn settings:
+	=============================
+	Burn mode: DAO,
+	CD Text: Off,
+	Cache disk or network files: No,
+	Cache small files: No,
+	Cache files smaller than 65536 bytes.
+	Audio Multisession: No
+	List of audio tracks:
+	=====================
+	Track 01: Length: 04:32.61, Pause frames: 150, Filters: 0, Name: 'BM, Callejero fino, La joaqui, Lola indigo - M.A Remix (audio).MP3'.
+	Track 02: Length: 02:42.22, Pause frames: 000, Filters: 0, Name: 'CALLEJERO FINO  DJ TAO Turreo Sessions #723.MP3'.
+	Track 03: Length: 02:45.59, Pause frames: 000, Filters: 0, Name: 'Callejero Fino, Four Plack - Fua Mi Amor (audio).MP3'.
+	Track 04: Length: 02:07.73, Pause frames: 000, Filters: 0, Name: 'EL NOBA  DJ TAO, DT.BILARDO Turreo Sessions #7.MP3'.
+	Track 05: Length: 04:17.46, Pause frames: 000, Filters: 0, Name: 'El Negro Tecla, DJ Tao, Pablo Lescano - Ahí Ahí Remix [ft. L-Gante, La T y la M] (Video Oficial).MP3'.
+	Track 06: Length: 05:39.15, Pause frames: 000, Filters: 0, Name: 'El Noba, Callejero Fino, Juanka, Kaleb Di Masi , L-Gante - TAMO CHELO (Remix).MP3'.
+	Track 07: Length: 02:43.43, Pause frames: 000, Filters: 0, Name: 'El Noba, La Joaqui, Al Records - PICA - (Shot By Breezy) CUMBIA 420 RKT.MP3'.
+	Track 08: Length: 02:29.15, Pause frames: 000, Filters: 0, Name: 'El Turko - 30 Grados (Audio).MP3'.
+	Track 09: Length: 02:53.30, Pause frames: 000, Filters: 0, Name: 'Emilia, Duki – Como Si No Importara (LetraLyrics).MP3'.
+	Track 10: Length: 02:21.08, Pause frames: 000, Filters: 0, Name: 'LA JOAQUI  DJ ALEX - TRAIDORA (audio oficial).MP3'.
+	Track 11: Length: 03:11.29, Pause frames: 000, Filters: 0, Name: 'LA JOAQUI  MISSION 08 - ALAN GOMEZ (LyricsLetra).MP3'.
+	Track 12: Length: 02:47.07, Pause frames: 000, Filters: 0, Name: 'LA JOAQUI Ft Salas & Gusty Dj - Dos Besitos.MP3'.
+	Track 13: Length: 02:16.05, Pause frames: 000, Filters: 0, Name: 'La Joaqui, El Noba, Alan Gomez - Butakera (LetraLyrics).MP3'.
+	Track 14: Length: 03:19.02, Pause frames: 000, Filters: 0, Name: 'Los Ángeles Azules, NICKI NICOLE - Otra Noche.MP3'.
+	Track 15: Length: 03:19.05, Pause frames: 000, Filters: 0, Name: 'Maria Becerra, Tiago PZK - CAZAME (LetraLyrics).MP3'.
+	Track 16: Length: 03:23.52, Pause frames: 000, Filters: 0, Name: 'No Se Ve (Remix).MP3'.
+	Track 17: Length: 03:23.29, Pause frames: 000, Filters: 0, Name: 'PA ROMPER LA DISCOTEKA - The La Planta, BM, Alejo Isakk, Locura Mix ( Video Oficial ).MP3'.
+	Track 18: Length: 03:49.48, Pause frames: 000, Filters: 0, Name: 'PARA COMEÇAR O FINAL DE SEMANA - FORTE FORTE DE LACOSTE - DJ Arana,Jeeh FDC,Menezes,LCKaiique,CeloBK.MP3'.
+	Track 19: Length: 02:37.74, Pause frames: 000, Filters: 0, Name: 'RYH - MDQ (Video Lyrics).MP3'.
+	Track 20: Length: 02:36.43, Pause frames: 000, Filters: 0, Name: 'TINI, La Joaqui, Steve Aoki - Muñecas.MP3'.
+	Total size: 63:18.66
+	
+18:33:04	#3 Text 0 File Burncd.cpp, Line 3196
+	HL-DT-ST DVDRAM GUE1N
+	Protección contra insuf. datos activado
+	
+18:33:04	#4 Text 0 File AudioCompilationImpl.cpp, Line 838
+	DRM: StartDrmRecording(RealRec:1, ImageRec:0, Copies:1)
+	DRM: Beginning burn process.
+	
+18:33:04	#5 Text 0 File Burncd.cpp, Line 3508
+	Turn on Disc-At-Once, using CD-R/RW media
+	
+18:33:05	#6 Text 0 File DlgWaitCD.cpp, Line 307
+	Last possible write address on media:   359848 ( 79:59.73)
+	Last address to be written:             284765 ( 63:18.65)
+	
+18:33:05	#7 Text 0 File DlgWaitCD.cpp, Line 319
+	Write in overburning mode: NO (enabled: CD)
+	
+18:33:05	#8 Text 0 File DlgWaitCD.cpp, Line 2972
+	Recorder: HL-DT-ST DVDRAM GUE1N;
+	   CDR code: 00 97 27 18; OSJ entry from: Plasmon Data systems Ltd.
+	   ATIP Data:
+	     Special    Info [hex] 1: D0 00 A0, 2: 61 1B 12 (LI 97:27.18), 3: 4F 3B 4A (LO 79:59.74)
+	     Additional Info [hex] 1: 00 00 80 (invalid), 2: 00 80 00 (invalid), 3: 00 80 80 (invalid)
+	
+18:33:05	#9 Text 0 File DlgWaitCD.cpp, Line 493
+	>>> Protocol of DlgWaitCD activities: <<<
+	=========================================
+	
+18:33:05	#10 Text 0 File ThreadedTransferInterface.cpp, Line 793
+	Setup items (after recorder preparation)
+	 0: TRM_AUDIO_NOPRE (BM, Callejero fino, La joaqui, Lola indigo - M.A Remix (audio).MP3)
+	    2 indices, index0 (150) not provided
+	    original disc pos #0 + 20461 (20461) = #20461/4:32.61
+	    relocatable, disc pos for caching/writing not required/not required
+	    -> TRM_AUDIO_NOPRE, 2352, config 0, wanted index0 0 blocks, length 20461 blocks [D: HL-DT-ST DVDRAM GUE1N]
+	 1: TRM_AUDIO_NOPRE (CALLEJERO FINO  DJ TAO Turreo Sessions #723.MP3)
+	    2 indices, index0 (0) not provided
+	    original disc pos #0 + 12172 (12172) = #12172/2:42.22
+	    relocatable, disc pos for caching/writing not required/not required
+	    -> TRM_AUDIO_NOPRE, 2352, config 0, wanted index0 0 blocks, length 12172 blocks [D: HL-DT-ST DVDRAM GUE1N]
+	 2: TRM_AUDIO_NOPRE (Callejero Fino, Four Plack - Fua Mi Amor (audio).MP3)
+	    2 indices, index0 (0) not provided
+	    original disc pos #0 + 12434 (12434) = #12434/2:45.59
+	    relocatable, disc pos for caching/writing not required/not required
+	    -> TRM_AUDIO_NOPRE, 2352, config 0, wanted index0 0 blocks, length 12434 blocks [D: HL-DT-ST DVDRAM GUE1N]
+	 3: TRM_AUDIO_NOPRE (EL NOBA  DJ TAO, DT.BILARDO Turreo Sessions #7.MP3)
+	    2 indices, index0 (0) not provided
+	    original disc pos #0 + 9598 (9598) = #9598/2:7.73
+	    relocatable, disc pos for caching/writing not required/not required
+	    -> TRM_AUDIO_NOPRE, 2352, config 0, wanted index0 0 blocks, length 9598 blocks [D: HL-DT-ST DVDRAM GUE1N]
+	 4: TRM_AUDIO_NOPRE (El Negro Tecla, DJ Tao, Pablo Lescano - Ahí Ahí Remix [ft. L-Gante, La T y la M] (Video Oficial).MP3)
+	    2 indices, index0 (0) not provided
+	    original disc pos #0 + 19321 (19321) = #19321/4:17.46
+	    relocatable, disc pos for caching/writing not required/not required
+	    -> TRM_AUDIO_NOPRE, 2352, config 0, wanted index0 0 blocks, length 19321 blocks [D: HL-DT-ST DVDRAM GUE1N]
+	 5: TRM_AUDIO_NOPRE (El Noba, Callejero Fino, Juanka, Kaleb Di Masi , L-Gante - TAMO CHELO (Remix).MP3)
+	    2 indices, index0 (0) not provided
+	    original disc pos #0 + 25440 (25440) = #25440/5:39.15
+	    relocatable, disc pos for caching/writing not required/not required
+	    -> TRM_AUDIO_NOPRE, 2352, config 0, wanted index0 0 blocks, length 25440 blocks [D: HL-DT-ST DVDRAM GUE1N]
+	 6: TRM_AUDIO_NOPRE (El Noba, La Joaqui, Al Records - PICA - (Shot By Breezy) CUMBIA 420 RKT.MP3)
+	    2 indices, index0 (0) not provided
+	    original disc pos #0 + 12268 (12268) = #12268/2:43.43
+	    relocatable, disc pos for caching/writing not required/not required
+	    -> TRM_AUDIO_NOPRE, 2352, config 0, wanted index0 0 blocks, length 12268 blocks [D: HL-DT-ST DVDRAM GUE1N]
+	 7: TRM_AUDIO_NOPRE (El Turko - 30 Grados (Audio).MP3)
+	    2 indices, index0 (0) not provided
+	    original disc pos #0 + 11190 (11190) = #11190/2:29.15
+	    relocatable, disc pos for caching/writing not required/not required
+	    -> TRM_AUDIO_NOPRE, 2352, config 0, wanted index0 0 blocks, length 11190 blocks [D: HL-DT-ST DVDRAM GUE1N]
+	 8: TRM_AUDIO_NOPRE (Emilia, Duki – Como Si No Importara (LetraLyrics).MP3)
+	    2 indices, index0 (0) not provided
+	    original disc pos #0 + 13005 (13005) = #13005/2:53.30
+	    relocatable, disc pos for caching/writing not required/not required
+	    -> TRM_AUDIO_NOPRE, 2352, config 0, wanted index0 0 blocks, length 13005 blocks [D: HL-DT-ST DVDRAM GUE1N]
+	 9: TRM_AUDIO_NOPRE (LA JOAQUI  DJ ALEX - TRAIDORA (audio oficial).MP3)
+	    2 indices, index0 (0) not provided
+	    original disc pos #0 + 10583 (10583) = #10583/2:21.8
+	    relocatable, disc pos for caching/writing not required/not required
+	    -> TRM_AUDIO_NOPRE, 2352, config 0, wanted index0 0 blocks, length 10583 blocks [D: HL-DT-ST DVDRAM GUE1N]
+	10: TRM_AUDIO_NOPRE (LA JOAQUI  MISSION 08 - ALAN GOMEZ (LyricsLetra).MP3)
+	    2 indices, index0 (0) not provided
+	    original disc pos #0 + 14354 (14354) = #14354/3:11.29
+	    relocatable, disc pos for caching/writing not required/not required
+	    -> TRM_AUDIO_NOPRE, 2352, config 0, wanted index0 0 blocks, length 14354 blocks [D: HL-DT-ST DVDRAM GUE1N]
+	11: TRM_AUDIO_NOPRE (LA JOAQUI Ft Salas & Gusty Dj - Dos Besitos.MP3)
+	    2 indices, index0 (0) not provided
+	    original disc pos #0 + 12532 (12532) = #12532/2:47.7
+	    relocatable, disc pos for caching/writing not required/not required
+	    -> TRM_AUDIO_NOPRE, 2352, config 0, wanted index0 0 blocks, length 12532 blocks [D: HL-DT-ST DVDRAM GUE1N]
+	12: TRM_AUDIO_NOPRE (La Joaqui, El Noba, Alan Gomez - Butakera (LetraLyrics).MP3)
+	    2 indices, index0 (0) not provided
+	    original disc pos #0 + 10205 (10205) = #10205/2:16.5
+	    relocatable, disc pos for caching/writing not required/not required
+	    -> TRM_AUDIO_NOPRE, 2352, config 0, wanted index0 0 blocks, length 10205 blocks [D: HL-DT-ST DVDRAM GUE1N]
+	13: TRM_AUDIO_NOPRE (Los Ángeles Azules, NICKI NICOLE - Otra Noche.MP3)
+	    2 indices, index0 (0) not provided
+	    original disc pos #0 + 14927 (14927) = #14927/3:19.2
+	    relocatable, disc pos for caching/writing not required/not required
+	    -> TRM_AUDIO_NOPRE, 2352, config 0, wanted index0 0 blocks, length 14927 blocks [D: HL-DT-ST DVDRAM GUE1N]
+	14: TRM_AUDIO_NOPRE (Maria Becerra, Tiago PZK - CAZAME (LetraLyrics).MP3)
+	    2 indices, index0 (0) not provided
+	    original disc pos #0 + 14930 (14930) = #14930/3:19.5
+	    relocatable, disc pos for caching/writing not required/not required
+	    -> TRM_AUDIO_NOPRE, 2352, config 0, wanted index0 0 blocks, length 14930 blocks [D: HL-DT-ST DVDRAM GUE1N]
+	15: TRM_AUDIO_NOPRE (No Se Ve (Remix).MP3)
+	    2 indices, index0 (0) not provided
+	    original disc pos #0 + 15277 (15277) = #15277/3:23.52
+	    relocatable, disc pos for caching/writing not required/not required
+	    -> TRM_AUDIO_NOPRE, 2352, config 0, wanted index0 0 blocks, length 15277 blocks [D: HL-DT-ST DVDRAM GUE1N]
+	16: TRM_AUDIO_NOPRE (PA ROMPER LA DISCOTEKA - The La Planta, BM, Alejo Isakk, Locura Mix ( Video Oficial ).MP3)
+	    2 indices, index0 (0) not provided
+	    original disc pos #0 + 15254 (15254) = #15254/3:23.29
+	    relocatable, disc pos for caching/writing not required/not required
+	    -> TRM_AUDIO_NOPRE, 2352, config 0, wanted index0 0 blocks, length 15254 blocks [D: HL-DT-ST DVDRAM GUE1N]
+	17: TRM_AUDIO_NOPRE (PARA COMEÇAR O FINAL DE SEMANA - FORTE FORTE DE LACOSTE - DJ Arana,Jeeh FDC,Menezes,LCKaiique,CeloBK.MP3)
+	    2 indices, index0 (0) not provided
+	    original disc pos #0 + 17223 (17223) = #17223/3:49.48
+	    relocatable, disc pos for caching/writing not required/not required
+	    -> TRM_AUDIO_NOPRE, 2352, config 0, wanted index0 0 blocks, length 17223 blocks [D: HL-DT-ST DVDRAM GUE1N]
+	18: TRM_AUDIO_NOPRE (RYH - MDQ (Video Lyrics).MP3)
+	    2 indices, index0 (0) not provided
+	    original disc pos #0 + 11849 (11849) = #11849/2:37.74
+	    relocatable, disc pos for caching/writing not required/not required
+	    -> TRM_AUDIO_NOPRE, 2352, config 0, wanted index0 0 blocks, length 11849 blocks [D: HL-DT-ST DVDRAM GUE1N]
+	19: TRM_AUDIO_NOPRE (TINI, La Joaqui, Steve Aoki - Muñecas.MP3)
+	    2 indices, index0 (0) not provided
+	    original disc pos #0 + 11743 (11743) = #11743/2:36.43
+	    relocatable, disc pos for caching/writing not required/not required
+	    -> TRM_AUDIO_NOPRE, 2352, config 0, wanted index0 0 blocks, length 11743 blocks [D: HL-DT-ST DVDRAM GUE1N]
+	--------------------------------------------------------------
+	
+18:33:05	#11 Text 0 File ThreadedTransferInterface.cpp, Line 995
+	Prepare [D: HL-DT-ST DVDRAM GUE1N] for write in CUE-sheet-DAO
+	DAO infos:
+	==========
+	 MCN: "†††††† Āᐁ"
+	 TOCType: 0x00; Session Closed, disc fixated
+	 Tracks 1 to 20:                                  Idx 0         Idx 1      Next Trk
+	   1: TRM_AUDIO_NOPRE, 2352/0x00, FilePos             0        352800      48477072, ISRC ""
+	   2: TRM_AUDIO_NOPRE, 2352/0x00, FilePos      48477072      48477072      77105616, ISRC ""
+	   3: TRM_AUDIO_NOPRE, 2352/0x00, FilePos      77105616      77105616     106350384, ISRC ""
+	   4: TRM_AUDIO_NOPRE, 2352/0x00, FilePos     106350384     106350384     128924880, ISRC ""
+	   5: TRM_AUDIO_NOPRE, 2352/0x00, FilePos     128924880     128924880     174367872, ISRC ""
+	   6: TRM_AUDIO_NOPRE, 2352/0x00, FilePos     174367872     174367872     234202752, ISRC ""
+	   7: TRM_AUDIO_NOPRE, 2352/0x00, FilePos     234202752     234202752     263057088, ISRC ""
+	   8: TRM_AUDIO_NOPRE, 2352/0x00, FilePos     263057088     263057088     289375968, ISRC ""
+	   9: TRM_AUDIO_NOPRE, 2352/0x00, FilePos     289375968     289375968     319963728, ISRC ""
+	  10: TRM_AUDIO_NOPRE, 2352/0x00, FilePos     319963728     319963728     344854944, ISRC ""
+	  11: TRM_AUDIO_NOPRE, 2352/0x00, FilePos     344854944     344854944     378615552, ISRC ""
+	  12: TRM_AUDIO_NOPRE, 2352/0x00, FilePos     378615552     378615552     408090816, ISRC ""
+	  13: TRM_AUDIO_NOPRE, 2352/0x00, FilePos     408090816     408090816     432092976, ISRC ""
+	  14: TRM_AUDIO_NOPRE, 2352/0x00, FilePos     432092976     432092976     467201280, ISRC ""
+	  15: TRM_AUDIO_NOPRE, 2352/0x00, FilePos     467201280     467201280     502316640, ISRC ""
+	  16: TRM_AUDIO_NOPRE, 2352/0x00, FilePos     502316640     502316640     538248144, ISRC ""
+	  17: TRM_AUDIO_NOPRE, 2352/0x00, FilePos     538248144     538248144     574125552, ISRC ""
+	  18: TRM_AUDIO_NOPRE, 2352/0x00, FilePos     574125552     574125552     614634048, ISRC ""
+	  19: TRM_AUDIO_NOPRE, 2352/0x00, FilePos     614634048     614634048     642502896, ISRC ""
+	  20: TRM_AUDIO_NOPRE, 2352/0x00, FilePos     642502896     642502896     670122432, ISRC ""
+	DAO layout:
+	===========
+	 ___Start_|____Track_|_Idx_|_CtrlAdr_|_____Size_|______NWA_|_RecDep__________
+	     -150 |  lead-in |   0 |    0x01 |        0 |        0 | 0x00
+	     -150 |        1 |   0 |    0x21 |        0 |        0 | 0x00
+	        0 |        1 |   1 |    0x21 |    20461 |        0 | 0x00
+	    20461 |        2 |   0 |    0x21 |        0 |        0 | 0x00
+	    20461 |        2 |   1 |    0x21 |    12172 |    20461 | 0x00
+	    32633 |        3 |   0 |    0x21 |        0 |        0 | 0x00
+	    32633 |        3 |   1 |    0x21 |    12434 |    32633 | 0x00
+	    45067 |        4 |   0 |    0x21 |        0 |        0 | 0x00
+	    45067 |        4 |   1 |    0x21 |     9598 |    45067 | 0x00
+	    54665 |        5 |   0 |    0x21 |        0 |        0 | 0x00
+	    54665 |        5 |   1 |    0x21 |    19321 |    54665 | 0x00
+	    73986 |        6 |   0 |    0x21 |        0 |        0 | 0x00
+	    73986 |        6 |   1 |    0x21 |    25440 |    73986 | 0x00
+	    99426 |        7 |   0 |    0x21 |        0 |        0 | 0x00
+	    99426 |        7 |   1 |    0x21 |    12268 |    99426 | 0x00
+	   111694 |        8 |   0 |    0x21 |        0 |        0 | 0x00
+	   111694 |        8 |   1 |    0x21 |    11190 |   111694 | 0x00
+	   122884 |        9 |   0 |    0x21 |        0 |        0 | 0x00
+	   122884 |        9 |   1 |    0x21 |    13005 |   122884 | 0x00
+	   135889 |       10 |   0 |    0x21 |        0 |        0 | 0x00
+	   135889 |       10 |   1 |    0x21 |    10583 |   135889 | 0x00
+	   146472 |       11 |   0 |    0x21 |        0 |        0 | 0x00
+	   146472 |       11 |   1 |    0x21 |    14354 |   146472 | 0x00
+	   160826 |       12 |   0 |    0x21 |        0 |        0 | 0x00
+	   160826 |       12 |   1 |    0x21 |    12532 |   160826 | 0x00
+	   173358 |       13 |   0 |    0x21 |        0 |        0 | 0x00
+	   173358 |       13 |   1 |    0x21 |    10205 |   173358 | 0x00
+	   183563 |       14 |   0 |    0x21 |        0 |        0 | 0x00
+	   183563 |       14 |   1 |    0x21 |    14927 |   183563 | 0x00
+	   198490 |       15 |   0 |    0x21 |        0 |        0 | 0x00
+	   198490 |       15 |   1 |    0x21 |    14930 |   198490 | 0x00
+	   213420 |       16 |   0 |    0x21 |        0 |        0 | 0x00
+	   213420 |       16 |   1 |    0x21 |    15277 |   213420 | 0x00
+	   228697 |       17 |   0 |    0x21 |        0 |        0 | 0x00
+	   228697 |       17 |   1 |    0x21 |    15254 |   228697 | 0x00
+	   243951 |       18 |   0 |    0x21 |        0 |        0 | 0x00
+	   243951 |       18 |   1 |    0x21 |    17223 |   243951 | 0x00
+	   261174 |       19 |   0 |    0x21 |        0 |        0 | 0x00
+	   261174 |       19 |   1 |    0x21 |    11849 |   261174 | 0x00
+	   273023 |       20 |   0 |    0x21 |        0 |        0 | 0x00
+	   273023 |       20 |   1 |    0x21 |    11743 |   273023 | 0x00
+	   284766 | lead-out |   1 |    0x01 |        0 |        0 | 0x00
+	
+18:33:05	#12 Text 0 File SCSIPTICommands.cpp, Line 215
+	SPTILockVolume - completed successfully for FSCTL_LOCK_VOLUME
+	
+18:33:05	#13 Text 0 File Burncd.cpp, Line 4294
+	Caching options: cache CDRom or Network-No, small files-No (<64KB)
+	
+18:33:05	#14 Phase 36 File dlgbrnst.cpp, Line 1762
+	Burn process started at 24x (3.600 KB/s)
+	
+18:33:05	#15 Text 0 File ThreadedTransferInterface.cpp, Line 2721
+	Verifying disc position of item 0 (relocatable, no disc pos, no patch infos, orig at #0): write at #0
+	
+18:33:05	#16 Text 0 File ThreadedTransferInterface.cpp, Line 2721
+	Verifying disc position of item 1 (relocatable, no disc pos, no patch infos, orig at #0): write at #20461
+	
+18:33:05	#17 Text 0 File ThreadedTransferInterface.cpp, Line 2721
+	Verifying disc position of item 2 (relocatable, no disc pos, no patch infos, orig at #0): write at #32633
+	
+18:33:05	#18 Text 0 File ThreadedTransferInterface.cpp, Line 2721
+	Verifying disc position of item 3 (relocatable, no disc pos, no patch infos, orig at #0): write at #45067
+	
+18:33:05	#19 Text 0 File ThreadedTransferInterface.cpp, Line 2721
+	Verifying disc position of item 4 (relocatable, no disc pos, no patch infos, orig at #0): write at #54665
+	
+18:33:05	#20 Text 0 File ThreadedTransferInterface.cpp, Line 2721
+	Verifying disc position of item 5 (relocatable, no disc pos, no patch infos, orig at #0): write at #73986
+	
+18:33:05	#21 Text 0 File ThreadedTransferInterface.cpp, Line 2721
+	Verifying disc position of item 6 (relocatable, no disc pos, no patch infos, orig at #0): write at #99426
+	
+18:33:05	#22 Text 0 File ThreadedTransferInterface.cpp, Line 2721
+	Verifying disc position of item 7 (relocatable, no disc pos, no patch infos, orig at #0): write at #111694
+	
+18:33:05	#23 Text 0 File ThreadedTransferInterface.cpp, Line 2721
+	Verifying disc position of item 8 (relocatable, no disc pos, no patch infos, orig at #0): write at #122884
+	
+18:33:05	#24 Text 0 File ThreadedTransferInterface.cpp, Line 2721
+	Verifying disc position of item 9 (relocatable, no disc pos, no patch infos, orig at #0): write at #135889
+	
+18:33:05	#25 Text 0 File ThreadedTransferInterface.cpp, Line 2721
+	Verifying disc position of item 10 (relocatable, no disc pos, no patch infos, orig at #0): write at #146472
+	
+18:33:05	#26 Text 0 File ThreadedTransferInterface.cpp, Line 2721
+	Verifying disc position of item 11 (relocatable, no disc pos, no patch infos, orig at #0): write at #160826
+	
+18:33:05	#27 Text 0 File ThreadedTransferInterface.cpp, Line 2721
+	Verifying disc position of item 12 (relocatable, no disc pos, no patch infos, orig at #0): write at #173358
+	
+18:33:05	#28 Text 0 File ThreadedTransferInterface.cpp, Line 2721
+	Verifying disc position of item 13 (relocatable, no disc pos, no patch infos, orig at #0): write at #183563
+	
+18:33:05	#29 Text 0 File ThreadedTransferInterface.cpp, Line 2721
+	Verifying disc position of item 14 (relocatable, no disc pos, no patch infos, orig at #0): write at #198490
+	
+18:33:05	#30 Text 0 File ThreadedTransferInterface.cpp, Line 2721
+	Verifying disc position of item 15 (relocatable, no disc pos, no patch infos, orig at #0): write at #213420
+	
+18:33:05	#31 Text 0 File ThreadedTransferInterface.cpp, Line 2721
+	Verifying disc position of item 16 (relocatable, no disc pos, no patch infos, orig at #0): write at #228697
+	
+18:33:05	#32 Text 0 File ThreadedTransferInterface.cpp, Line 2721
+	Verifying disc position of item 17 (relocatable, no disc pos, no patch infos, orig at #0): write at #243951
+	
+18:33:05	#33 Text 0 File ThreadedTransferInterface.cpp, Line 2721
+	Verifying disc position of item 18 (relocatable, no disc pos, no patch infos, orig at #0): write at #261174
+	
+18:33:05	#34 Text 0 File ThreadedTransferInterface.cpp, Line 2721
+	Verifying disc position of item 19 (relocatable, no disc pos, no patch infos, orig at #0): write at #273023
+	
+18:33:05	#35 Text 0 File MMC.cpp, Line 17687
+	StartDAO : CD-Text - Off
+	
+18:33:05	#36 Text 0 File MMC.cpp, Line 22363
+	Set BUFE: Buffer underrun protection -> ON 
+	
+18:33:05	#37 Text 0 File MMC.cpp, Line 17915
+	CueData, Len=184
+	21 00 00 01 00 00 00 00 
+	21 01 00 00 00 00 00 00 
+	21 01 01 00 00 00 02 00 
+	21 02 01 00 00 04 22 3d 
+	21 03 01 00 00 07 11 08 
+	21 04 01 00 00 0a 02 43 
+	21 05 01 00 00 0c 0a 41 
+	21 06 01 00 00 10 1c 24 
+	21 07 01 00 00 16 07 33 
+	21 08 01 00 00 18 33 13 
+	21 09 01 00 00 1b 14 22 
+	21 0a 01 00 00 1e 0d 40 
+	21 0b 01 00 00 20 22 48 
+	21 0c 01 00 00 23 2e 1a 
+	21 0d 01 00 00 26 21 21 
+	21 0e 01 00 00 28 31 26 
+	21 0f 01 00 00 2c 08 28 
+	21 10 01 00 00 2f 1b 2d 
+	21 11 01 00 00 32 33 16 
+	21 12 01 00 00 36 0e 33 
+	21 13 01 00 00 3a 04 18 
+	21 14 01 00 00 3c 2a 17 
+	01 aa 01 01 00 3f 12 42 
+	
+18:33:05	#38 Text 0 File ThreadedTransfer.cpp, Line 269
+	Pipe memory size 83836800
+	
+18:34:00	#39 SPTI -1106 File SCSIPassThrough.cpp, Line 179
+	CdRom1: SCSIStatus(x02) WinError(0) NeroError(-1106)
+	Sense Key:  0x03 (KEY_MEDIUM_ERROR)
+	Sense Code: 0x73
+	Sense Qual: 0x03
+	CDB Data:   0x2A 00 FF FF FF 6A 00 00 1B 00 00 00 
+	Sense Area: 0x71 00 03 00 00 00 00 0A 00 00 00 00 73 03 
+	Buffer x0d12a340: Len xf810
+	0x00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+	0x00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+	0x00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+	
+18:34:00	#40 CDR -1106 File Writer.cpp, Line 303
+	Power calibration error
+	D: HL-DT-ST DVDRAM GUE1N
+	
+18:34:00	#41 Phase 38 File dlgbrnst.cpp, Line 1762
+	Burn process failed at 24x (3.600 KB/s)
+	
+18:34:00	#42 Text 0 File AudioCompilationImpl.cpp, Line 863
+	DRM: DRM burn session terminated.
+	
+18:34:00	#43 Text 0 File AudioCompilationImpl.cpp, Line 892
+	DRM: Closing entire DRM handling. Bye.
+	
+18:34:00	#44 Text 0 File SCSIPTICommands.cpp, Line 261
+	SPTIDismountVolume - completed successfully for FSCTL_DISMOUNT_VOLUME
+	
+18:34:05	#45 Text 0 File Cdrdrv.cpp, Line 11185
+	DriveLocker: UnLockVolume completed
+	
+18:34:05	#46 Text 0 File SCSIPTICommands.cpp, Line 424
+	UnLockMCN - completed sucessfully for IOCTL_STORAGE_MCN_CONTROL
+	
+
+Existing drivers:
+
+Registry Keys:
+HKLM\Software\Microsoft\Windows NT\CurrentVersion\WinLogon

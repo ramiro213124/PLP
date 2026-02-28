@@ -1,0 +1,72 @@
+------------------------------------------------------------------------------------------------------
+                                             PREDICADOS
+------------------------------------------------------------------------------------------------------
+?Term1 = ?Term2               ---> unifica el primero con el segundo. True cuando unifican.
+sort(+List,-Sorted)           ---> devuelve en Sorted la lista original ordenada, elimina duplicados.
+msort(+List,-Sorted)          ---> igual que sort solo que no elimina duplicados.
+nth1(?Index, ?List, ?Elem)    ---> true cuando Elem es el valor de indice indexado en 1 de List.
+nth0(?Index, ?List, ?Elem)    ---> igual que nth1 solo que indexado en 0.
+last(?List, ?Last)            ---> true cuando Last es el ultimo de List.
+select(?Elem, ?List1, ?List2) ---> List2 es List1 con Elem borrado de ella en una aparicion.
+delete(+List1, +Elem, -List2) ---> List2 es List1 con Elem borrado de ella, todas las veces que aparezca.
+reverse(?List1, ?List2)       ---> List2 esta en orden reverso de List1.
+numlist(+Low, +High, -List)   ---> List es la lista con los numeros del Low al High.
+sumlist(+List, -Sum)         ---> Sum es la suma de todos los elementos de List.
+flatten(+L1, -L2)             ---> L2 es la lista aplanada de L1 (solo los valores, ignora [] y niveles muertos)
+transpose(+Matrix,?Transpose) ---> Transpose es la transpuesta de Matrix.
+max_member(-L,+M).            ---> L es la lista cuya suma es la mas grande de M.
+min_member(-L,+M).            ---> L es la lista cuya suma es la mas chica de M.
+max_list(+List, -Max)         ---> Max es el maximo de List.
+min_list(+List, -Min)         ---> Min es el minimo de List.
+
+
+
+---------- Más usados ------------
+length(?List,?Length)                  ---> true cuando Length el largo de List.
+between(+Low, +High, ?Value)           ---> Low <= Value <= High
+append(+ListOfLists, ?List)            ---> concatena la lista de listas y lo instancia en List
+append(?List1, ?List2, ?List1AndList2) ---> concatena List1 con List2 y lo instancia en List1AndList2
+member(?Elem, ?List)                   ---> true cuando Elem pertenece a List.
+
+----------   Unarios --------------
+atom(+Term), true cuando Term es un atomo.
+is_list(+List), true cuando List es una lista.
+number(+N), true cuando N es un numero. 
+
+----- Predicados de Conjuntos -----
+list_to_set(+List, ?Set)          ---> convierte List en un conjunto eliminando duplicados, puede contener variables.
+is_set(+Set)                      ---> true cuando Set es un conjunto
+union(+Set1, +Set2, -Set3)        ---> Set3 es la union de Set1 y Set2
+intersection(+Set1, +Set2, -Set3) ---> Set3 es la interseccion de Set1 y Set2
+subset(+SubSet, +Set)             ---> true cuando SubSet es subconjunto de Set.
+subtract(+Set, +Delete, -Result)  ---> Result es el conjunto de eliminar todas las apariciones de la lista Delete en el conjunto Set.
+
+
+------------------------------------------------------------------------------------------------------
+                                     OPERACIONES EXTRA-LOGICAS
+------------------------------------------------------------------------------------------------------
+
+is, \=, ==   Comparan terminos en terminos de unificacion
+=:=, =\=, >, <, =<, >= Operadores aritmeticos (numeros)
+
+abs(+X)    ---> X is abs(3-4), X = 1.
+max(+N,+M) ---> X is max(3,2), X = 3. 
+min(+N,+M) ---> X is min(3,2), X = 2.
+gcd(+N,+M) ---> X is gcd(4,2), X = 2. Maximo comun divisor de N y M
+
+-- Instanciacion --
+var(X)    ---> da true si X no esta instanciada
+nonvar(X) ---> da true si X esta instanciada
+ground(X) ---> verifica si el termino compuesto X esta completamente instanciado
+
+-- Debug --
+trace
+notrace
+make, halt
+
+------------------------------------------------------------------------------------------------------
+  METAPREDICADOS (no permitido usar en parciales ni en practicas, salvo el not como unica excepcion)
+------------------------------------------------------------------------------------------------------
+
+not, bagof, setof, findall, maplist, include, forall, asserta, assertz, retract, retractall, 
+listing, help

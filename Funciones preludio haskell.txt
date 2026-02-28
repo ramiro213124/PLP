@@ -1,0 +1,99 @@
+----------------------------------------------------------------------------------------------
+** Algunas de estas funciones no se encuentran definidas en el preludio, sino en los módulos
+List o Maybe. Para usarlas, incluir la(s) línea(s) import Data.List y/o import Data.Maybe,
+import Data.Ord
+respectivamente en el archivo fuente.
+----------------------------------------------------------------------------------------------
+  FUNCIONES: 
+
+  foldr -  Toma el segundo argumento y el last de la lista y aplica la funcion, luego lo hace con el penultimo y asi
+    Input: foldr (+) 5 [1,2,3,4]
+
+    Output: 15
+
+  scanr - Lo mismo que el anterior solo que devuelve una lista con los pasos intermedios
+   Input: scanr (+) 5 [1,2,3,4]
+
+   Output: [15,14,12,9,5]
+
+ foldl - Lo mismo que foldr solo que arraca con el primero
+ scarl - Lo mismo que scanr solo que arranca por el primero
+
+ foldr1 - Lo mismo que foldr solo que en lugar de tomar un tercer parametro toma los ultimos 2 de la lista para empezar
+ scanr1 - Lo mismo que sanr solo que toma los ultimos 2 de la lista para arrancar
+
+ foldl1 - Lo mismo que folr1 solo que arranca desde los primeros 2
+ scanl1 - Lo mismo que sacnr1 solo que arranca desde los primeros 2
+
+  zip	is right-lazy
+    zip [1,2] ['a', 'b']
+    [(1,'a'),(2,'b')]
+  zipWith
+    zipWith (+) [1, 2, 3] [4, 5, 6]
+    -- [5,7,9]
+  all
+  nub :: Eq a => [a] -> [a]
+  The nub function removes duplicate elements from a list.
+
+  replicate FINITO
+  repeat INFINITO
+  iterate INFINITO
+
+  filter
+  map
+
+  concatMap - Igual que map pero se lo aplica a cada elemento
+  Ej:  concatMap (\x -> [(x,x+2,x/2)]) [1,3,5]
+                [(1.0,3.0,0.5),(3.0,5.0,1.5),(5.0,7.0,2.5)]
+
+  span - Devuelve una tupla donde el fst es el prefijo mas largo que cumple el predicado en una lista, el snd es el resto
+  Ej: span (<3) [1,3,2,1,3,1,2,3,4]
+      ([1], [3,2,1,3,1,2,3,4]
+      span (<3) [1,2,2,2,4,1,1,1,1,2]
+      ([1,2,2,2],[4,1,1,1,1,2])
+
+  takeWhile - Lo mismo que el anterior solo que devuelve una lista que cumple con el predicado, el resto no lo devuelve.
+  Ej: takeWhile (<3) [1,2,2,2,4,1,1,1,1,2]
+      [1,2,2,2]
+
+  dropWhile - Dropea el prefijo mas largo que cumple el predicado
+  Ej: dropWhile (<3) [1,2,2,2,4,1,1,1,1,2]
+      [4,1,1,1,1,2]
+  
+  compare
+  comparing
+  Se usa en conjuncion con sortBy en tuplas para ordenar
+   Ej:
+   personas = [("Alice", 25), ("Bob", 20), ("Charlie", 30)]
+   sortBy(comparing snd) personas
+   [("Bob",20),("Alice",25),("Charlie",30)]
+ 
+  MONADAS (JODIDO usa el tipo Maybe):
+  find 
+  isNothing, fromJust 
+  maybe (como funcion)
+  lookup
+  (>>=) 
+  ----------------------------------------------------------------------
+  FACILES:
+
+  union, intersect
+  take, drop 
+  !! dada una lista y un indice, devuelve el elemento en ese indice
+     [1,2,3,4] !! 0  
+     1
+  reverse
+  concat
+  elem
+  any
+  null
+  head, tail, init, last, length
+  and, or, sum, max, maximum, min, minimum
+  (==), (/=)
+  not
+  ord ASCII
+  chr  
+  fst, snd	
+  mod
+  even, odd
+  (++)
